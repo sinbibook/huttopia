@@ -619,57 +619,9 @@ button {
         display: none;
     }
 
-    .nav-menu li:last-child {
-        display: flex;
-    }
-
-    /* 모바일: 버튼 그룹을 우측 하단 fixed로 배치 */
-    .button-group {
-        position: fixed !important;
-        right: 20px !important;
-        bottom: 30px !important;
-        gap: 12px !important;
-        flex-direction: column !important;
-        z-index: 999;
-    }
-
-    .button-group .btn-book,
-    .button-group .btn-ybs {
-        width: 90px;
-        text-align: center;
-    }
-
-    .book-full {
-        display: none;
-    }
-
-    .book-short {
-        display: inline;
-    }
-
-    .ybs-full {
-        display: none;
-    }
-
-    .ybs-short {
-        display: inline;
-    }
-
-    .btn-book {
-        padding: 8px 0;
-        font-size: 12px;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-    }
-
-    .btn-ybs {
-        padding: 8px 0;
-        font-size: 12px;
-        display: flex;
-        align-items: center;
-        justify-content: center;
-    }
+    /* 예약 · YBS 묶음(.button-group)은 예전엔 이 폭에서 우측 하단 fixed 로 내려갔다.
+       이제 헤더 줄에 그대로 두고, 우측 하단은 js/trip-float-buttons.js 의
+       예약하기 · 상담하기가 맡는다(전 template-* 공통). */
 
     /* --- DROPDOWN (모바일) --- */
 
