@@ -1,7 +1,7 @@
 {
   "metadata": {
-    "version": "1.76.0",
-    "generatedAt": "2026-12-08T06:12:01.580817238Z",
+    "version": "1.77.0",
+    "generatedAt": "2026-12-08T06:12:55.184904424Z",
     "templateType": "fullpage_visual",
     "propertyId": "9ec1346a-8f16-4bc6-a685-3bcb8e4f8b44",
     "homepageId": "9bed22b5-71a0-48e1-b515-ff5a6f8f375b"
@@ -5216,14 +5216,14 @@
                     "id": "f8e9914f-6073-43bb-b6fb-89b92d5e9f14",
                     "url": "https://jlnjajtcnyqupfaqjerz.supabase.co/storage/v1/object/public/app-images/homepage/9bed22b5-71a0-48e1-b515-ff5a6f8f375b/index_closing/1775461020862-wwkarvrvrab.jpg",
                     "sortOrder": 0,
-                    "description": "",
+                    "description": " ",
                     "isSelected": true,
                     "blockId": null
                   }
                 ],
                 "videos": [ ],
                 "mediaType": "image",
-                "description": " "
+                "description": "자연 속 여유로운 휴식의 시간,홍천 휴토피아 글램핑&펜션"
               },
               "essence": {
                 "title": "",
